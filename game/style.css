@@ -1,0 +1,25 @@
+/* Ember Clash — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #120a08; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Verdana, Geneva, sans-serif;
+}
+#wrap { width: min(96vw, 1280px); text-align: center; }
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #1a0f14;
+  border: 2px solid #4a2c1c;
+  border-radius: 6px;
+}
+#help {
+  color: #c9b8a8;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 10px 4px 0;
+}
